@@ -1,4 +1,5 @@
-﻿# Compara dois números inteiros e indica se são iguais ou diferentes.
+# Compara dois números inteiros e indica se são iguais ou diferentes.
+# Nota: a comparação permite verificar ambos os casos possíveis.
 num1 = int(input("Introduz um número: "))
 num2 = int(input("Introduz outro número: "))
 
