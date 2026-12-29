@@ -8,4 +8,4 @@ if num1 == num2:
     print("Os números introduzidos são iguais.")
 else:
     print("Os números introduzidos são diferentes.")
-    
+    # Revisao PR: validacao de entrada para Atividade 7.
